@@ -224,6 +224,9 @@ body {
   font-weight: normal;
   line-height: 1.5;
   background: var(--color-white);
+  direction: rtl;
+  unicode-bidi: bidi-override;
+    font-family: 'Tajawal', 'Amiri', 'Cairo', sans-serif;
 }
 
 h1,
@@ -11770,6 +11773,14 @@ input[type=radio] ~ label::after {
   height: 100%;
 }
 
+.bd-service-content:hover .desc{
+ color: white;
+}
+.bd-service-content:hover a {
+ color: white;
+}
+
+
 /* service style three */
 .bd-service-three {
   position: relative;
@@ -11791,6 +11802,7 @@ input[type=radio] ~ label::after {
 }
 .bd-service-three:hover .title {
   margin-bottom: 20px;
+  color: white;
 }
 .bd-service-three .icon {
   position: absolute;
@@ -11811,6 +11823,7 @@ input[type=radio] ~ label::after {
   height: 100%;
   border-radius: 12px;
 }
+
 .bd-service-three .bd-service-content {
   background-color: transparent;
   padding: 70px 30px 30px 30px;
